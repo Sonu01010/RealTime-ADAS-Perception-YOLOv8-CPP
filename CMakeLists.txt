@@ -1,0 +1,7 @@
+﻿cmake_minimum_required(VERSION 3.16)
+project(ADAS_FCW LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(adas_fcw src/main.cpp)
+target_include_directories(adas_fcw PRIVATE "C:/OpenCV_CUDA/include")
+target_link_libraries(adas_fcw PRIVATE "C:/OpenCV_CUDA/x64/vc17/lib/opencv_world4100.lib")
